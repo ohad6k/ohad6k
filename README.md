@@ -1,37 +1,51 @@
-I build tools for coding agents, then run controlled experiments to check whether they work.
+# Ohad Krispin
 
-### What I am working on
+I build tools for people making software with coding agents, and websites they can make their own.
 
-**[emulo](https://github.com/ohad6k/emulo)** mines your Claude Code and Codex session logs into a
-`you.md` profile an agent reads before a task, so it behaves like something that already knows how
-you work. 275 stars.
+## What I build
 
-**[VibeRaven](https://github.com/ohad6k/VibeRaven)** is a cockpit for AI coding agents: map the
-repo, control what an agent can touch, see what changed before you ship.
+### [Plate by Ohad Krispin](https://getplate.pages.dev/)
 
-### The part I am more interested in
+Website templates with their own visual direction. Explore the live sites and choose a starting point for your project.
 
-Most claims about agent tooling are untested, including mine. So in August I ran a pre-registered
-replication against my own product, with the decision rule fixed before a single run executed.
+### [Emulo](https://github.com/ohad6k/emulo)
 
-60 generations, three conditions: nothing appended, my mined profile, and a **placebo**, a
-length-matched profile of a designer who does not exist and who never mentions a single thing the
-experiment measures.
+Find the instructions you keep repeating to your coding agents. Emulo reads your session history, shows dated evidence and helps turn it into an editable `you.md` profile.
 
-None of my three predictions separated the profile from the placebo. One separated in reverse of
-the direction I predicted, on my profile's own stated rule. The strongest number from the earlier
-run did not replicate.
+Start with a report of your own history:
 
-I am publishing it anyway, including the reversal and the four reasons the earlier positive result
-was weaker than it looked. A tool that has never been tested against a control is a claim, not a
-result.
+```sh
+uvx emulo --coach
+```
 
-### Elsewhere
+[How profiles work and which agents can load them](https://emulo.vercel.app/agent-profile).
 
-Recent open source: two fixes to [Cabinet](https://github.com/cabinetai/cabinet), an install
-failure on Windows that nobody in the tracker had named, and four shipped skill defaults broken by
-an upstream rename.
+### [VibeRaven](https://viberaven.dev/)
 
-I also make cinematic motion pieces built from real data rather than mockups.
+Inspect an AI-built app before launch. The local Studio brings together provider context, release diffs and checks for gaps around authentication, billing and database access.
 
-[x.com/BiosRiosz](https://x.com/BiosRiosz)
+Run this from your project:
+
+```sh
+npx -y viberaven
+```
+
+Repository checks are a starting point. They do not establish that your deployed app is secure or that its payment flow works.
+
+[Public repository and setup instructions](https://github.com/ohad6k/VibeRaven).
+
+## What I have tested
+
+I ran a pre-registered, 60-run experiment on Emulo: no profile, my real profile, and a length-matched fictional profile.
+
+None of my three predictions met the pass rule against both controls. Saturation changed versus no profile, but that result did not separate my profile from the placebo.
+
+I published the result and its limitations. Extracting a recognizable preference and proving it improves an agent's work are separate questions.
+
+[Read the experiment](https://emulo.vercel.app/placebo).
+
+## Get in touch
+
+If you tried one of these tools, tell me what you were trying to do and where it helped or got stuck. If you work on coding agents or their evaluations, I would also like to compare notes on testing memory and instruction following.
+
+[X](https://x.com/BiosRiosz) · [LinkedIn](https://www.linkedin.com/in/ohadkrispin)
